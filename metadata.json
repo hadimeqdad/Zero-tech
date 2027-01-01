@@ -1,0 +1,6 @@
+{
+  "name": "Zero tech",
+  "description": "منتخبی از گجت ها و لوازم جانبی برای تجربه بهتر دنیای دیجیتال | تکنولوژی، ساده تر از همیشه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
